@@ -1,0 +1,378 @@
+
+/* =====================================
+   AXIS AI - SIGN UP PAGE
+   ===================================== */
+
+* {
+  box-sizing: border-box;
+}
+
+.signup-container {
+  min-height: calc(100vh - 16px);
+  margin: 8px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #ffffff;
+  border-radius: 20px;
+  overflow: hidden;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =====================================
+   LEFT SIDE - BRANDING
+   ===================================== */
+
+.signup-left {
+  background: linear-gradient(
+    125deg,
+    #11152d 0%,
+    #25245b 48%,
+    #111832 100%
+  );
+  color: #ffffff;
+  padding: 28px 22%;
+  display: flex;
+  flex-direction: column;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.brand-icon {
+  width: 26px;
+  height: 26px;
+  background: rgba(255, 255, 255, 0.13);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.left-content {
+  margin-top: 70px;
+}
+
+.left-content h1 {
+  font-size: 36px;
+  line-height: 1.08;
+  letter-spacing: -0.7px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 20px;
+}
+
+.left-description {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #d1d2e9;
+  margin-bottom: 30px;
+}
+
+.features-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.feature-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  color: #f1f1fa;
+}
+
+.check-icon {
+  width: 26px;
+  height: 26px;
+  min-width: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(25, 170, 119, 0.2);
+  color: #45c89a;
+  border-radius: 50%;
+  font-size: 15px;
+}
+
+.social-proof {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  margin-top: 48px;
+  padding-top: 25px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.avatar-group {
+  display: flex;
+}
+
+.avatar {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #e8c7b0, #8a9bb4);
+  color: #20223b;
+  border: 2px solid #25245b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 700;
+  margin-left: -8px;
+}
+
+.avatar:first-child {
+  margin-left: 0;
+}
+
+.rating .stars {
+  color: #ffd52e;
+  font-size: 17px;
+  letter-spacing: 2px;
+}
+
+.rating p {
+  font-size: 11px;
+  color: #d8d9e9;
+  margin-top: 2px;
+}
+
+/* =====================================
+   RIGHT SIDE - SIGN UP FORM
+   ===================================== */
+
+.signup-right {
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 45px 30px;
+}
+
+.signup-form-container {
+  width: 100%;
+  max-width: 350px;
+}
+
+.signup-form-container h2 {
+  font-size: 29px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  color: #171827;
+  margin: 0 0 9px;
+}
+
+.login-text {
+  font-size: 14px;
+  color: #85858d;
+  margin-bottom: 34px;
+}
+
+.login-text a,
+.terms-text a {
+  color: #5147d9;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+/* Form fields */
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 17px;
+}
+
+.form-group label {
+  font-size: 12px;
+  font-weight: 600;
+  color: #333441;
+  margin-bottom: 7px;
+}
+
+.form-group input {
+  width: 100%;
+  height: 46px;
+  border: 1px solid #e5e6eb;
+  background: #f9f9fb;
+  border-radius: 10px;
+  padding: 0 13px;
+  font-size: 13px;
+  color: #292a35;
+  outline: none;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.form-group input::placeholder {
+  color: #a0a1aa;
+}
+
+.form-group input:focus {
+  border-color: #6256e8;
+  box-shadow: 0 0 0 3px rgba(98, 86, 232, 0.1);
+}
+
+/* Create account button */
+
+.create-account-btn {
+  width: 100%;
+  height: 45px;
+  margin-top: 7px;
+  border: none;
+  border-radius: 10px;
+  background: linear-gradient(100deg, #5144df, #6960ee);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 6px 12px rgba(83, 69, 220, 0.2);
+}
+
+.create-account-btn:hover {
+  opacity: 0.94;
+}
+
+/* Divider */
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 27px 0;
+}
+
+.divider span {
+  flex: 1;
+  height: 1px;
+  background: #eeeeef;
+}
+
+.divider p {
+  color: #92929a;
+  font-size: 11px;
+  white-space: nowrap;
+}
+
+/* Social login buttons */
+
+.social-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.social-btn {
+  width: 100%;
+  height: 40px;
+  border: 1px solid #e8e8eb;
+  background: #ffffff;
+  border-radius: 10px;
+  color: #393a46;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.social-btn:hover {
+  background: #fafaff;
+  border-color: #d2d0f5;
+}
+
+.google-icon {
+  font-size: 16px;
+  font-weight: 700;
+  margin-right: 9px;
+  color: #4285f4;
+}
+
+.facebook-icon {
+  display: inline-flex;
+  width: 16px;
+  height: 16px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #1877f2;
+  color: white;
+  font-size: 13px;
+  margin-right: 9px;
+}
+
+.github-icon {
+  font-size: 15px;
+  margin-right: 9px;
+}
+
+/* Terms and privacy */
+
+.terms-text {
+  margin-top: 19px;
+  text-align: center;
+  color: #9999a1;
+  font-size: 10px;
+  line-height: 1.6;
+}
+
+.terms-text a {
+  font-weight: 500;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+   ===================================== */
+
+@media (max-width: 900px) {
+  .signup-container {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .signup-left {
+    padding: 28px 12%;
+  }
+
+  .left-content h1 {
+    font-size: 29px;
+  }
+}
+
+@media (max-width: 650px) {
+  .signup-container {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    min-height: 100vh;
+    border-radius: 0;
+  }
+
+  .signup-left {
+    padding: 25px 30px;
+  }
+
+  .left-content {
+    margin-top: 35px;
+  }
+
+  .left-content h1 {
+    font-size: 29px;
+  }
+
+  .social-proof {
+    margin-top: 25px;
+  }
+
+  .signup-right {
+    padding: 40px 25px;
+  }
+}
+.error-message {
+  color: #e53935;
+  font-size: 13px;
+  margin-top: 5px;
+}
